@@ -1,0 +1,21 @@
+{
+  "name": "jobsnap",
+  "version": "1.0.0",
+  "description": "JobSnap - AI-Powered Resume-Based Job Recommender",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "heroku-postbuild": "cd frontend && npm install && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["jobs", "resume", "mern", "nodejs", "express", "react"],
+  "author": "JobSnap Team",
+  "license": "MIT"
+}
